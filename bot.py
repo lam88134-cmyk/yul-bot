@@ -189,7 +189,7 @@ ITEMS_PER_PAGE = 5
 from telegram import Update, InlineKeyboardButton, InlineKeyboardMarkup
 from telegram.ext import Application, CommandHandler, CallbackQueryHandler, MessageHandler, filters, ContextTypes
 
-BOT_TOKEN = "9176197602:AAFT-t7c4lyGlLeW80_EJ29mzV9ujPPJuws"
+BOT_TOKEN = "8667729226:AAG_DjEl7FA50Lq5CFEvaYfNqEqEuqaRjvE"
 PASSWORD = ["yuldz", "Yuldz"]
 authenticated_users = set()
 
